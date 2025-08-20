@@ -1,16 +1,14 @@
-# flutter_todo_application
+# A&I 3기 Flutter과정 실전 투두 앱 V3
 
-A new Flutter project.
+이 버전에서는 BLOC 아키텍처가 적용되었습니다.
+
+![07필터기능 개발](https://github.com/user-attachments/assets/b1d944be-76d3-4d7b-969c-06cb471b2308)
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```
+git clone https://github.com/SangWook16074/flutter_todo_application_v2.git
+flutter clean
+flutter pub get
+flutter run
+```
